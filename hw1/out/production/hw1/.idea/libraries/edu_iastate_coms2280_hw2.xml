@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="edu.iastate.coms2280.hw2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/edu.iastate.coms2280.hw2.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
